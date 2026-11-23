@@ -82,27 +82,27 @@ Wa(h)re Haustier(liebe) lehnt Kauf und Verkauf von Tieren ab. Wenn sich jemand i
 
 Schick den Beitrag jemandem, der Hängeohren liebt. Alle Quellen auf der Seite „Qualzucht“, Link im Profil. Folg @wahrehaustierliebe, die Qualzucht-Reihe geht weiter.
 
-Bilder: Oleg Yunakov/CC BY-SA 4.0; Afribee/CC BY-SA 3.0; Antony Stanley/CC BY-SA 2.0; Harold Cecchetti/CC BY-SA 4.0; Hugo Bayet/CC BY-SA 4.0; Michelle Skindzelewski/gemeinfrei; ZephyrNines/CC BY 4.0; KaroleKoly/CC BY-SA 4.0. Zuschnitt und Text: Wa(h)re Haustier(liebe)
+Bilder: Oleg Yunakov/CC BY-SA 4.0; Afribee/CC BY-SA 3.0; Antony Stanley/CC BY-SA 2.0; Harold Cecchetti/CC BY-SA 4.0; Hugo Bayet/CC BY-SA 4.0; Michelle Skindzelewski/gemeinfrei; ZephyrNines/CC BY 4.0; Takkiln/CC BY-SA 4.0. Zuschnitt und Text: Wa(h)re Haustier(liebe)
 
 #wahrehaustierliebe #qualzucht #widderkaninchen #kaninchen #adoptierenstattkaufen
 
 ## Bildnachweis
 
-Bilder: Oleg Yunakov/CC BY-SA 4.0; Afribee/CC BY-SA 3.0; Antony Stanley/CC BY-SA 2.0; Harold Cecchetti/CC BY-SA 4.0; Hugo Bayet/CC BY-SA 4.0; Michelle Skindzelewski/gemeinfrei; ZephyrNines/CC BY 4.0; KaroleKoly/CC BY-SA 4.0
+Bilder: Oleg Yunakov/CC BY-SA 4.0; Afribee/CC BY-SA 3.0; Antony Stanley/CC BY-SA 2.0; Harold Cecchetti/CC BY-SA 4.0; Hugo Bayet/CC BY-SA 4.0; Michelle Skindzelewski/gemeinfrei; ZephyrNines/CC BY 4.0; Takkiln/CC BY-SA 4.0
 
 Bilder je Folie (Originale unter bilder/, Zuschnitte 1080 x 1350 px unter bilder/final/; Lizenz, Urheber, Titel und Maße am 23.11.2026 über die Commons-API geprüft, Einzelheiten in bilder/NACHWEIS.md):
 - Folie 1: „2025-10-19 - Animals - 06.jpg“, Oleg Yunakov, CC BY-SA 4.0 (weißes Kaninchen mit Hängeohren sitzt auf Holzspänen)
 - Folie 2: „Thuringian colouring.JPG“, Afribee, CC BY-SA 3.0 (Nahaufnahme, langes hängendes Ohr)
 - Folie 3: „Hector Chows Down (6823002932).jpg“, Antony Stanley, CC BY-SA 2.0 (Kaninchen frisst Brokkoli, Ohr liegt breit neben dem Kopf)
-- Folie 4: „Holland lop rabbit.jpg“, Harold Cecchetti, CC BY-SA 4.0 (zehn Jahre alter Kater auf Rasen)
+- Folie 4: „Holland lop rabbit.jpg“, Harold Cecchetti, CC BY-SA 4.0 (zehn Jahre altes Männchen auf Rasen)
 - Folie 5: „Domestic mini lop rabbit lying down 02.jpg“, Hugo Bayet, CC BY-SA 4.0 (liegt in einem Gitter-Gehege; das Bild belegt kein Schmerzzeichen, die Folie behauptet das auch nicht über dieses Tier)
 - Folie 6: „Born dec 52008 bunnies 027.JPG“, Michelle Skindzelewski, gemeinfrei (junges Tier, eine Hand krault am Kinn; nur die Hand ist zu sehen)
 - Folie 7: „Rabbit named Jupiter.jpg“, ZephyrNines, CC BY 4.0 (Kaninchen auf dem Schoß einer Person, kein Gesicht im Bild; die Person ist nicht als Halterin belegt)
-- Folie 8: „Lapins béliers hollandais.jpg“, KaroleKoly, CC BY-SA 4.0 (zwei Kaninchen mit Hängeohren in einer Wohnung)
+- Folie 8: „Grey Holland Lop rabbit.jpg“, Takkiln, CC BY-SA 4.0 (graues Hängeohrkaninchen frontal, ruhiger Blick in die Kamera; ersetzt am 23.11.2026 auf Annemaries Wunsch das Bild mit zwei Kaninchen in einer Wohnung)
 
 Hinweis: Bei CC BY-SA gilt Weitergabe unter gleichen Bedingungen für die zugeschnittenen Bearbeitungen. Alle Bilder zeigen Kaninchen mit Hängeohren, laut Dateiseite oder Kategorie (Lop rabbits, Holland Lop, Mini Lop); die Bilder belegen keine Krankheit der gezeigten Tiere.
 
-Bildwunsch (nicht erfüllt): Für Folie 8 wäre ein Foto aus einem Kaninchen-Tierheim oder einer Auffangstation passender. Ein Commons-Foto, das laut Dateiseite dort aufgenommen und zugleich als Hängeohrkaninchen belegt ist, habe ich nicht gefunden. Wenn ihr ein eigenes oder freigegebenes Tierheimfoto habt, kann es Folie 8 ersetzen.
+Folie 8: Ein Tierheimfoto, das zugleich als Hängeohrkaninchen belegt ist, fand sich nicht. Annemarie hat am 23.11.2026 entschieden, ein passendes anderes Bild zu nehmen; gewählt ist das ruhige Porträt von Takkiln. Es zeigt kein Tierheim und behauptet auch keines.
 
 ## Belege der Inhalte
 

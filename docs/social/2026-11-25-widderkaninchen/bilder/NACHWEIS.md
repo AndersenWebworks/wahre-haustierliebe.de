@@ -11,7 +11,7 @@ Quelle jeweils Wikimedia Commons; Lizenz, Urheber, Maße und Kategorien am 23.11
 | 5 | Domestic mini lop rabbit lying down 02.jpg | https://commons.wikimedia.org/wiki/File:Domestic_mini_lop_rabbit_lying_down_02.jpg | Hugo Bayet | CC BY-SA 4.0 | 3024 x 4032 |
 | 6 | Born dec 52008 bunnies 027.JPG | https://commons.wikimedia.org/wiki/File:Born_dec_52008_bunnies_027.JPG | Michelle Skindzelewski | Public domain | 2560 x 1920 |
 | 7 | Rabbit named Jupiter.jpg | https://commons.wikimedia.org/wiki/File:Rabbit_named_Jupiter.jpg | ZephyrNines | CC BY 4.0 | 1242 x 1651 |
-| 8 | Lapins béliers hollandais.jpg | https://commons.wikimedia.org/wiki/File:Lapins_b%C3%A9liers_hollandais.jpg | KaroleKoly | CC BY-SA 4.0 | 1704 x 2048 |
+| 8 | Grey Holland Lop rabbit.jpg | https://commons.wikimedia.org/wiki/File:Grey_Holland_Lop_rabbit.jpg | Takkiln | CC BY-SA 4.0 | 3456 x 2304 |
 
 ## Bildinhalt und Ort je Folie
 
@@ -22,7 +22,7 @@ Quelle jeweils Wikimedia Commons; Lizenz, Urheber, Maße und Kategorien am 23.11
 5. Graues Kaninchen liegt in einem Gitter-Gehege auf Fliesen („lying down inside its pen“), Kopf frontal, beide Ohren hängen; Kategorie „Mini Lop“. Das Bild belegt kein Schmerzzeichen; die Folie behauptet das nicht über dieses Tier.
 6. Junges weißes Kaninchen mit grauem hängendem Ohr, eine Hand krault am Kinn; nur die Hand ist zu sehen. Beschreibung „Holland lop show bunny“, Kategorie „Holland Lop“.
 7. Graues Kaninchen sitzt im Profil auf dem Schoß einer Person (nur Bein und Arm im Bild, kein Gesicht), langes Ohr hängt; Beschreibung „A blue, lop-ear rabbit viewed from the side“, Kategorie „Lop rabbits“. Die Person ist nicht als Halterin belegt.
-8. Zwei Kaninchen mit hängenden Ohren in einer Wohnung auf Holzboden und Teppich; Beschreibung „Deux lapins béliers hollandais à deux couleurs“. Tiere im Bild klein, Auflösung der Tiere gering.
+8. Graues Kaninchen sitzt frontal vor unscharfem hellem Hintergrund, beide Ohren hängen seitlich, Blick zur Kamera; Beschreibung „Hollandlop“, Kategorie „Holland Lop“. Zuschnitt 4:5 aus der Bildmitte (1843 x 2304 px, auf 1080 x 1350 skaliert). Ersetzt am 23.11.2026 auf Annemaries Wunsch das Wohnungsbild (KaroleKoly).
 
 ## Nicht gefunden und Alternativen
 
@@ -31,4 +31,4 @@ Quelle jeweils Wikimedia Commons; Lizenz, Urheber, Maße und Kategorien am 23.11
 - „Widderkaninchen 002.JPG“ (CC BY-SA 3.0) steht unter „Lop rabbits“, zeigt aber aufrechte Ohren; nicht verwendet.
 - Rest des Kandidatenpools (35 Bilder mit geprüfter Lizenz, Einzelangaben) liegt im ignorierten Ordner tmp/widder-bilder/ (nicht im Repo).
 
-Bilder: Oleg Yunakov/CC BY-SA 4.0; Afribee/CC BY-SA 3.0; Antony Stanley/CC BY-SA 2.0; Harold Cecchetti/CC BY-SA 4.0; Hugo Bayet/CC BY-SA 4.0; Michelle Skindzelewski/gemeinfrei; ZephyrNines/CC BY 4.0; KaroleKoly/CC BY-SA 4.0
+Bilder: Oleg Yunakov/CC BY-SA 4.0; Afribee/CC BY-SA 3.0; Antony Stanley/CC BY-SA 2.0; Harold Cecchetti/CC BY-SA 4.0; Hugo Bayet/CC BY-SA 4.0; Michelle Skindzelewski/gemeinfrei; ZephyrNines/CC BY 4.0; Takkiln/CC BY-SA 4.0
