@@ -12,7 +12,7 @@ Aufbau: Einstieg über den Widerspruch „sanft, ruhig, entspannt“ und die Hä
 **Folie 1** (Bild: folie-1)
 „Sanft, ruhig und entspannt.“
 So beschreibt ein Ratgeber das Widderkaninchen.
-Was, wenn genau das ein Warnzeichen ist?
+Dabei gehört Ruhe bei Kaninchen zu den Schmerzzeichen.
 Wisch durch. Es liegt an den Ohren.
 Quelle: Rassebeschreibung Fressnapf
 
@@ -36,11 +36,10 @@ Das sind Halterumfrage und kleine Studien, keine Zufallsstichproben.
 Quelle: Chivers u. a. 2023 (551 Halter, Großbritannien); Johnson und Burn 2019
 
 **Folie 5** (Bild: folie-5)
-„So ruhig und gelassen.“
-Stell dir vor, du hättest ständig Ohrenschmerzen. Du würdest still werden und dich zurückziehen.
-Bei Kaninchen sieht genau das nach Charakter aus: Schmerz und Hörverlust zeigen sich meist als weniger Aktivität. Das wird leicht übersehen.
-Eine Tierärztin fragt im Fachinterview: Vielleicht sind sie so ruhig, weil sie unter chronischen Ohrenschmerzen leiden?
-Quelle: Vetjournal 07/08 2023; Chivers u. a. 2023; RSPCA (der Satz mit „Stell dir vor“ ist ein Vergleich zur eigenen Erfahrung, keine Quellenaussage)
+„So ruhig und gelassen.“ So gelten Tiere mit Hängeohren.
+Ohrenschmerzen machen still. Das kennst du: Du ziehst dich zurück und willst deine Ruhe. Kaninchen werden dann auch still. Bei ihnen sieht das nach Charakter aus.
+Schmerz und Hörverlust zeigen sich beim Kaninchen meist als weniger Aktivität. Halter und Tierärzte übersehen das leicht.
+Quelle: Vetjournal 07/08 2023; Chivers u. a. 2023; RSPCA (der Satz „Das kennst du“ ist ein Vergleich zur eigenen Erfahrung, keine Quellenaussage)
 
 **Folie 6** (Bild: folie-6)
 Woran du Ohrenprobleme erkennst:
@@ -69,11 +68,11 @@ wahre-haustierliebe.de, Link im Profil
 
 ## Caption
 
-Sanft, ruhig, entspannt? Bei Widderkaninchen kann genau das ein Warnzeichen sein.
+Ruhig heißt nicht entspannt. Bei Kaninchen gehört Ruhe zu den Schmerzzeichen, und Widderkaninchen haben gut zweieinhalbmal so oft ein Ohrproblem wie Kaninchen mit Stehohren.
 
 Die Hängeohren sind kein Schönheitsmerkmal. Zwischen zwei Ohrknorpeln liegt eine Lücke aus Weichgewebe, das Ohr knickt ab, und mit ihm der Gehörgang. Er ist enger, Ohrenschmalz und Entzündungsflüssigkeit fließen schlecht ab. In einer britischen Umfrage hatte rund jedes vierte Hängeohrkaninchen ein tierärztlich festgestelltes Ohrproblem, bei Kaninchen mit Stehohren rund jedes zehnte. Die Studien sind klein oder beruhen auf Angaben von Haltern; ein genaues Maß für alle Widderkaninchen gibt es nicht.
 
-Ohrenschmerzen und Hörverlust zeigen sich beim Kaninchen oft nur als Ruhe. Was als „sanft und entspannt“ gilt, kann ein Tier sein, das sich zurückzieht. Das heißt nicht, dass jedes Widderkaninchen leidet.
+Ohrenschmerzen und Hörverlust zeigen sich beim Kaninchen meist nur als weniger Aktivität. Halter und Tierärzte übersehen das leicht. Was als „sanft und entspannt“ gilt, ist deshalb manchmal ein Tier, das sich zurückzieht. Nicht jedes Widderkaninchen leidet.
 
 Du lebst mit einem Widderkaninchen? Das ist kein Vorwurf, es geht um die Zucht. Lass die Ohren in der Tierarztpraxis kontrollieren und verzichte auf Nachwuchs. Woran du Ohrenprobleme erkennst, steht auf Folie 6. Speicher sie dir.
 
@@ -113,10 +112,10 @@ Alle Inhalte stammen aus der Seite „Qualzucht“, https://wahre-haustierliebe.
 - Folie 2: QUEN-Merkblatt Nr. 17 (Stand 02.02.2026): „Bei Stehohrkaninchen sorgen drei ineinandergreifende Knorpel für einen festen Halt der stehenden Ohren. Bei Widderkaninchen hingegen besteht zwischen dem zweiten und dritten Knorpel … eine 3-5 mm breite Lücke, die nur mit Weichteilgewebe ausgefüllt ist, wodurch es zur Bildung der Schlappohren kommt. Dies verursacht ein Abknicken des Ohrkanals … ein Resultat der durch den Menschen vorgenommenen Selektion.“ Johnson und Burn 2019 (Vorabfassung, Einleitung): „The wild type has erect and mobile pinna …“, 3 bis 5 mm Weichgewebe zwischen Knorpelring und Tragus-Knorpel.
 - Folie 3: QUEN: Ohrkanal enger, Trommelfell schwer bis unmöglich darzustellen, „schmerzhafte Ansammlungen von Entzündungsmaterial … aufgrund der Anatomie nicht nach außen ablaufen“. Vetjournal 07/08 2023 (Tierärztin Mag. Daniela Huemer): „besonders enger Gehörgang, der abgeknickt und schlecht belüftet ist. Dadurch kommt es zu einem Cerumenstau; das Ohr kann sich nicht selbst reinigen, entzündet sich, das kann im schlimmsten Fall ins Mittelohr übergehen.“
 - Folie 4: Chivers u. a. 2023 (PLOS ONE): 551 gültige Antworten, „Approximately 25% of lop-eared rabbits had ear conditions indicated by a vet versus 10% of erect-eared rabbits“ (Ergebnisteil: 24,7 % gegen 9,8 %). Johnson und Burn 2019: 30 Kaninchen eines Kaninchen-Tierheims, Gehörgangsstenose 13 von 15 gegen 2 von 15 (Zahlen aus der Vorabfassung, bioRxiv). Beide Studien nennen selbst, dass sie keine Zufallsstichproben sind (Selbstauswahl der Halter, Tierheim-Population). „Jedes vierte“ und „etwa jedes zehnte“ runden 24,7 % und 9,8 %.
-- Folie 1: „Was, wenn genau das ein Warnzeichen ist?“ ist eine offene Frage als Einstieg, keine Behauptung; Folie 5 und Chivers u. a. tragen „kann“.
+- Folie 1 und Caption-Einstieg: „Ruhe gehört bei Kaninchen zu den Schmerzzeichen“ ist als Aussage formuliert, ohne Konjunktiv. Beleg: RSPCA und Rabbit Welfare Association nennen „ruhiger als üblich“ und Teilnahmslosigkeit als Zeichen, Chivers u. a.: Schmerz zeigt sich meist als weniger Aktivität. Gesagt wird nicht, dass jedes ruhige Kaninchen Schmerzen hat.
 - Folie 6 („Speicher dir diese Folie“): Handlungsimpuls ohne Druck; die Folie ist eine Merkliste.
 - Folie 4 („gut zweieinhalbmal so oft“): eigene Rechnung, 24,7 % durch 9,8 % ist rund 2,5; keine Aussage der Studie. Zweck: Wer „jedes vierte“ als „drei von vier sind gesund“ liest, soll die Größenordnung des Unterschieds sehen.
-- Folie 5 („Stell dir vor“): Brücke zur eigenen Erfahrung, damit die Leser die Ruhe als mögliches Schmerzzeichen nachfühlen. Der Vergleich zeigt genau eine Sache (Schmerz macht still); er behauptet nichts über Gefühle des Kaninchens, die belegte Aussage steht im zweiten Satz (Chivers u. a.). Vetjournal (Interview): „Diese Tiere gelten als besonders ruhig und gelassen – vielleicht, weil sie unter chronischen Ohrenschmerzen leiden?“ (im Original eine Frage der Tierärztin). Chivers u. a.: „behavioural signs of pain and hearing loss usually manifest as unresponsiveness and reduced activity, which can easily go unnoticed by owners or vets“. RSPCA: „Changes to their normal behaviours (being quieter than usual)“ als Zeichen. „Kann Schmerz sein“ ist bewusst vorsichtig: Nicht jedes ruhige Kaninchen hat Schmerzen.
+- Folie 5: „So gelten Tiere mit Hängeohren“ (Vetjournal: „Diese Tiere gelten als besonders ruhig und gelassen“) ist die belegte Zuschreibung. „Das kennst du“ ist die Brücke zur eigenen Erfahrung und zeigt genau eine Sache (Schmerz macht still); „Kaninchen werden dann auch still“ und „Halter und Tierärzte übersehen das leicht“ sind Chivers u. a. („can easily go unnoticed by owners or vets“) und RSPCA. Die Frage der Tierärztin („vielleicht, weil sie unter chronischen Ohrenschmerzen leiden?“) steht bewusst nicht mehr auf der Folie: Sie ist im Interview eine Vermutung, kein Befund, und als Ist-Zustand würde sie mehr sagen, als die Quelle trägt. Vetjournal (Interview): „Diese Tiere gelten als besonders ruhig und gelassen – vielleicht, weil sie unter chronischen Ohrenschmerzen leiden?“ (im Original eine Frage der Tierärztin). Chivers u. a.: „behavioural signs of pain and hearing loss usually manifest as unresponsiveness and reduced activity, which can easily go unnoticed by owners or vets“. RSPCA: „Changes to their normal behaviours (being quieter than usual)“ als Zeichen. „Kann Schmerz sein“ ist bewusst vorsichtig: Nicht jedes ruhige Kaninchen hat Schmerzen.
 - Folie 6: Rabbit Welfare Association (Checkliste: Kratzen am Ohr, Kopfschütteln oder Kopfschiefhaltung, Rötung, Ausfluss, Geruch, Schwellung am Ohransatz, Teilnahmslosigkeit, „Startles easily“ als möglicher Hörverlust, reduzierte Reaktion auf Geräusche); RSPCA (ruhiger als üblich, lautes Zähneknirschen); Tasso (plötzliches Zusammenzucken bei Berührung); QUEN („schmerzbedingte Kopfscheue“); TVT-Merkblatt 157: „Futterverweigerung stellt immer einen Notfall dar!“. Die Folie fasst zusammen und verspricht keine Diagnose; auf der Seite steht dazu: Viele Tiere zeigen kaum Zeichen.
 - Folie 7: Rabbit Welfare Association: Ohruntersuchung auch bei scheinbar gesunden Tieren; TVT 157: Hochheben an den Ohren „ist abzulehnen“; „Verzichte auf Nachwuchs“ folgt der Projektlinie (Ablehnung auch „guter“ Zucht) und Chivers u. a. (nicht mit Tieren züchten, die frühe Anzeichen oder Ohrenerkrankungen in der Familie haben); „Es geht um die Zucht, nicht um dich“ nach der Seite („Es geht hier um die Zucht, nicht um deine Haltung“).
 - Folie 8: Deutscher Tierschutzbund, Pressemeldungen vom 27.11.2025 („Viele tierische Weihnachtsgeschenke finden sich im Laufe des neuen Jahres in den Tierheimen wieder“) und 05.12.2023 (Kaninchen auf den Wunschzetteln; Abgaben meist erst nach Wochen oder Monaten, nicht gleich nach Weihnachten); Rabbit Welfare Association zitiert John Chitty: „Avoid buying baby lop-eared rabbits, and do not support the breeding of them; adopt instead.“ Die Entscheidung gegen ein Tier ist Projektlinie (Seite „Noch nicht bereit für ein Tier“).
