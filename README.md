@@ -113,7 +113,7 @@ Der Pages-Workflow läuft automatisch bei jedem Push auf `main` und kann zusätz
 
 ## Kontaktformular
 
-Die Kontaktseite bleibt GitHub-Pages-tauglich und nutzt keinen serverseitigen Mailversand. Das Formular baut per JavaScript einen vorbereiteten `mailto:`-Entwurf an `mail@andersen-webworks.de`. Nutzer prüfen und senden die Mail anschließend in ihrem eigenen E-Mail-Programm.
+Die Kontaktseite bleibt GitHub-Pages-tauglich und nutzt keinen serverseitigen Mailversand. Das Formular baut per JavaScript einen vorbereiteten `mailto:`-Entwurf an `kontakt@wahre-haustierliebe.de`. Nutzer prüfen und senden die Mail anschließend in ihrem eigenen E-Mail-Programm.
 
 Dadurch liegen keine SMTP-Zugangsdaten im Repository und es ist kein externer Formdienst nötig. Eine serverseitige Versandbestätigung gibt es bei diesem statischen Weg nicht.
 
