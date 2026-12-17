@@ -82,6 +82,7 @@
 - Qualzucht und Rassekrankheiten erkennen: https://wahre-haustierliebe.de/qualzucht/index.html
 - Adoption statt Kauf: Abgabealter, Tierheim und verantwortungsvolle Vermittlung: https://wahre-haustierliebe.de/adoption/index.html
 - Woher kommt mein Tier? Zoofachhandel, Kleinanzeigen, Züchter, Tierheim: https://wahre-haustierliebe.de/woher-kommt-mein-tier/index.html
+- Ein Tier als Geschenk? Weihnachten, Geburtstag und was vorher geklärt sein muss: https://wahre-haustierliebe.de/tiere-als-geschenk/index.html
 - Haustier-Selbsttest: Bin ich bereit für ein Tier?: https://wahre-haustierliebe.de/selbsttest/index.html
 - Tier-Notfall: Warnsignale, Vergiftung und wann du sofort handeln musst: https://wahre-haustierliebe.de/notfall/index.html
 - Tierärztlichen Notdienst finden: Bundesländer-Übersicht: https://wahre-haustierliebe.de/notfall/tierarzt-notdienst/index.html
@@ -166,6 +167,7 @@
 - https://wahre-haustierliebe.de/qualzucht/index.html - Qualzucht und Rassekrankheiten verstehen und beim Tierkauf vermeiden
 - https://wahre-haustierliebe.de/adoption/index.html - Abgabealter prüfen und Tier aus dem Tierschutz adoptieren statt zu früh kaufen
 - https://wahre-haustierliebe.de/woher-kommt-mein-tier/index.html - Herkunftswege von Haustieren einordnen und vor dem Kauf oder der Übernahme prüfen
+- https://wahre-haustierliebe.de/tiere-als-geschenk/index.html - Vor dem Verschenken eines Tieres klären, ob Mensch und Tier zusammenpassen, und Alternativen finden
 - https://wahre-haustierliebe.de/selbsttest/index.html - Selbsttest vor Haustieranschaffung
 - https://wahre-haustierliebe.de/notfall/index.html - Tiermedizinische Warnsignale und Notfallentscheidung
 - https://wahre-haustierliebe.de/notfall/tierarzt-notdienst/index.html - Tierärztlichen Notdienst nach Bundesland finden
@@ -997,6 +999,28 @@ Sources:
 - Bundesministerium: Überarbeitung der Haltungsgutachten für Zierfische und Reptilien: https://www.bmleh.de/DE/themen/tiere/tierschutz/haltungsgutachten-ueberarbeitung.html
 - Europäisches Parlament: Erste EU-Regeln für Hunde und Katzen: https://www.europarl.europa.eu/news/de/press-room/20250616IPR28963/erste-eu-regeln-fur-wohlergehen-und-ruckverfolgbarkeit-von-hunden-und-katzen
 - EUR-Lex: Verordnung (EU) 2026/1818 über das Wohlergehen von Hunden und Katzen und deren Rückverfolgbarkeit: https://eur-lex.europa.eu/eli/reg/2026/1818/oj
+
+### Ein Tier als Geschenk? Weihnachten, Geburtstag und was vorher geklärt sein muss
+URL: https://wahre-haustierliebe.de/tiere-als-geschenk/index.html
+Facts:
+- Der Deutsche Tierschutzbund rät davon ab, Tiere zu verschenken, und hält die Feiertage für keinen geeigneten Zeitpunkt für die Eingewöhnung.
+- Ohne Einwilligung der Erziehungsberechtigten dürfen Wirbeltiere nicht an Kinder oder Jugendliche unter 16 Jahren abgegeben werden (§ 11c Tierschutzgesetz).
+Important boundaries:
+- Wie viele verschenkte Tiere in Deutschland wieder abgegeben werden, wird nicht erhoben; die Aussagen dazu stammen aus der Erfahrung der Tierheime.
+- Die Kostenangaben sind Mindestschätzungen des Tierschutzbundes ohne Tierarzt- und Versicherungskosten.
+- Die Rechtshinweise geben den Wortlaut der Vorschriften wieder und ersetzen keine Rechtsberatung.
+- Die Studien zu Denkfallen wurden an Geschenken, Aufgaben, Babyfotos und Kaufentscheidungen allgemein gemacht, nicht an Tiergeschenken; sie erklären Muster, sie belegen sie nicht für den Tierkauf.
+Sources:
+- Deutscher Tierschutzbund: Tiere sind keine Weihnachtsgeschenke: https://www.tierschutzbund.de/tiere-themen/tierschutz-im-alltag/tiere-sind-keine-weihnachtsgeschenke/
+- Deutscher Tierschutzbund: Pressemeldung vom 27.11.2025: https://www.tierschutzbund.de/ueber-uns/aktuelles/presse/meldung/tiere-sind-keine-weihnachtsgeschenke-verantwortung-endet-nicht-unterm-baum/
+- Deutscher Tierschutzbund: Pressemeldung vom 05.12.2023: https://www.tierschutzbund.de/ueber-uns/aktuelles/presse/meldung/tiere-sind-keine-weihnachtsgeschenke/
+- Tierschutzgesetz § 11c: https://www.gesetze-im-internet.de/tierschg/__11c.html
+- BGB § 477: https://www.gesetze-im-internet.de/bgb/__477.html
+- Gebührenordnung für Tierärzte (GOT): https://www.gesetze-im-internet.de/got_2022/
+- Deutscher Tierschutzbund: Illegaler Heimtierhandel, Auswertung 2025: https://www.tierschutzbund.de/fileadmin/Seiten/tierschutzbund.de/Downloads/Berichte/Auswertung_Illegaler_Heimtierhandel_2025.pdf
+- VIER PFOTEN: Tiere gehören nicht unter den Weihnachtsbaum (2023): https://www.vier-pfoten.de/unseregeschichten/presse/dezember-2023/tiere-gehoeren-nicht-unter-den-weihnachtsbaum
+- Deutscher Tierschutzbund: Silvester mit Haustieren: https://www.tierschutzbund.de/tiere-themen/tierschutz-im-alltag/tiere-an-silvester/
+- Holland (2019): Acquiring a Pet Dog: https://www.mdpi.com/2076-2615/9/4/124
 
 ### Haustier-Selbsttest: Bin ich bereit für ein Tier?
 URL: https://wahre-haustierliebe.de/selbsttest/index.html

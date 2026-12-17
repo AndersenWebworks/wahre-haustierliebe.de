@@ -3442,6 +3442,81 @@
       }
     },
     {
+      "id": "tiere-als-geschenk",
+      "url": "https://wahre-haustierliebe.de/tiere-als-geschenk/index.html",
+      "title": "Ein Tier als Geschenk? Weihnachten, Geburtstag und was vorher geklärt sein muss",
+      "description": "Warum der Tierschutzbund vom Verschenken abrät, was Studien zu geschenkten Tieren zeigen, was Tiere wirklich kosten und was du stattdessen schenken kannst.",
+      "intent": "Vor dem Verschenken eines Tieres klären, ob Mensch und Tier zusammenpassen, und Alternativen finden",
+      "keywords": [
+        "Tier als Geschenk",
+        "Tiere zu Weihnachten",
+        "Haustier verschenken",
+        "Weihnachtsgeschenk Tier",
+        "Tier für Kinder",
+        "Patenschaft verschenken"
+      ],
+      "facts": [
+        "Der Deutsche Tierschutzbund rät davon ab, Tiere zu verschenken, und hält die Feiertage für keinen geeigneten Zeitpunkt für die Eingewöhnung.",
+        "Ohne Einwilligung der Erziehungsberechtigten dürfen Wirbeltiere nicht an Kinder oder Jugendliche unter 16 Jahren abgegeben werden (§ 11c Tierschutzgesetz)."
+      ],
+      "citationGuardrails": [
+        "Wie viele verschenkte Tiere in Deutschland wieder abgegeben werden, wird nicht erhoben; die Aussagen dazu stammen aus der Erfahrung der Tierheime.",
+        "Die Kostenangaben sind Mindestschätzungen des Tierschutzbundes ohne Tierarzt- und Versicherungskosten.",
+        "Die Rechtshinweise geben den Wortlaut der Vorschriften wieder und ersetzen keine Rechtsberatung.",
+        "Die Studien zu Denkfallen wurden an Geschenken, Aufgaben, Babyfotos und Kaufentscheidungen allgemein gemacht, nicht an Tiergeschenken; sie erklären Muster, sie belegen sie nicht für den Tierkauf."
+      ],
+      "sources": [
+        {
+          "label": "Deutscher Tierschutzbund: Tiere sind keine Weihnachtsgeschenke",
+          "url": "https://www.tierschutzbund.de/tiere-themen/tierschutz-im-alltag/tiere-sind-keine-weihnachtsgeschenke/"
+        },
+        {
+          "label": "Deutscher Tierschutzbund: Pressemeldung vom 27.11.2025",
+          "url": "https://www.tierschutzbund.de/ueber-uns/aktuelles/presse/meldung/tiere-sind-keine-weihnachtsgeschenke-verantwortung-endet-nicht-unterm-baum/"
+        },
+        {
+          "label": "Deutscher Tierschutzbund: Pressemeldung vom 05.12.2023",
+          "url": "https://www.tierschutzbund.de/ueber-uns/aktuelles/presse/meldung/tiere-sind-keine-weihnachtsgeschenke/"
+        },
+        {
+          "label": "Tierschutzgesetz § 11c",
+          "url": "https://www.gesetze-im-internet.de/tierschg/__11c.html"
+        },
+        {
+          "label": "BGB § 477",
+          "url": "https://www.gesetze-im-internet.de/bgb/__477.html"
+        },
+        {
+          "label": "Gebührenordnung für Tierärzte (GOT)",
+          "url": "https://www.gesetze-im-internet.de/got_2022/"
+        },
+        {
+          "label": "Deutscher Tierschutzbund: Illegaler Heimtierhandel, Auswertung 2025",
+          "url": "https://www.tierschutzbund.de/fileadmin/Seiten/tierschutzbund.de/Downloads/Berichte/Auswertung_Illegaler_Heimtierhandel_2025.pdf"
+        },
+        {
+          "label": "VIER PFOTEN: Tiere gehören nicht unter den Weihnachtsbaum (2023)",
+          "url": "https://www.vier-pfoten.de/unseregeschichten/presse/dezember-2023/tiere-gehoeren-nicht-unter-den-weihnachtsbaum"
+        },
+        {
+          "label": "Deutscher Tierschutzbund: Silvester mit Haustieren",
+          "url": "https://www.tierschutzbund.de/tiere-themen/tierschutz-im-alltag/tiere-an-silvester/"
+        },
+        {
+          "label": "Holland (2019): Acquiring a Pet Dog",
+          "url": "https://www.mdpi.com/2076-2615/9/4/124"
+        }
+      ],
+      "social": {
+        "title": "Ein Tier als Geschenk? - Wa(h)re Haustier(liebe)",
+        "description": "Wer gefragt werden sollte, was ein Tier kostet, was Studien zeigen und was du stattdessen schenken kannst.",
+        "image": "https://wahre-haustierliebe.de/assets/social/tiere-als-geschenk.png",
+        "imageAlt": "Kaninchen wird vor einer Adoption in einem Außengehege gehalten.",
+        "imageWidth": 1200,
+        "imageHeight": 630
+      }
+    },
+    {
       "id": "selbsttest",
       "url": "https://wahre-haustierliebe.de/selbsttest/index.html",
       "title": "Haustier-Selbsttest: Bin ich bereit für ein Tier?",

@@ -210,6 +210,15 @@ const pages = [
     lastmod: '2026-11-07',
   },
   {
+    id: 'tiere-als-geschenk',
+    slug: 'tiere-als-geschenk',
+    title: 'Ein Tier als Geschenk? Weihnachten, Geburtstag und was vorher geklärt sein muss',
+    description: 'Warum der Tierschutzbund vom Verschenken abrät, was Studien zu geschenkten Tieren zeigen, was Tiere wirklich kosten und was du stattdessen schenken kannst.',
+    intent: 'Vor dem Verschenken eines Tieres klären, ob Mensch und Tier zusammenpassen, und Alternativen finden',
+    priority: '0.85',
+    lastmod: '2026-12-17',
+  },
+  {
     id: 'selbsttest',
     slug: 'selbsttest',
     title: 'Haustier-Selbsttest: Bin ich bereit für ein Tier?',
@@ -462,6 +471,13 @@ const faqByPage = {
     ['Was ist ein Mitleidskauf, und warum rät der Tierschutzbund davon ab?', 'Ein Mitleidskauf ist der Kauf eines Tieres, weil es einem leidtut. Der Deutsche Tierschutzbund schreibt, ein Kauf aus Mitleid helfe nicht den Tieren, sondern denen, die ein schnelles Geschäft machen wollen, und jedes freigekaufte Tier werde sofort durch ein anderes ersetzt. Er rät, zuerst im Tierheim zu schauen. Wie stark Mitleidskäufe die Nachfrage erhöhen, ist hier nicht belegt.'],
     ['Wie finde ich ein Tierheim oder eine Notstation?', 'Im Tierheim-Finder des Deutschen Tierschutzbundes standen am 24. Oktober 2026 1.243 Einrichtungen. Man kann dort nach Einrichtungsart filtern, etwa Tierheim, Auffangstation, Lebenshof oder Tierschutzverein, nicht nach Tierart. Frag deshalb bei der Einrichtung nach, ob sie die gesuchte Tierart vermittelt.'],
   ],
+  'tiere-als-geschenk': [
+    ['Darf man ein Tier zu Weihnachten verschenken?', 'Verboten ist es nicht. Ohne Einwilligung der Erziehungsberechtigten darf aber niemand ein Wirbeltier an ein Kind oder einen Jugendlichen unter 16 Jahren abgeben (§ 11c Tierschutzgesetz). Der Deutsche Tierschutzbund rät davon ab, Tiere zu verschenken, zu Weihnachten wie zu jedem anderen Anlass, und hält die Feiertage für keinen guten Zeitpunkt für einen Einzug.'],
+    ['Was passiert, wenn ein verschenktes Tier nicht passt?', 'Der Tierschutzbund schreibt, viele unüberlegt verschenkte Tiere fänden sich im Laufe des neuen Jahres im Tierheim wieder, oft vor dem Sommerurlaub. Häufig unterschätzen die Beschenkten Zeit, Kosten und Aufwand. Für das Tier ist der Verlust des neuen Zuhauses belastend, und viele Tierheime sind voll.'],
+    ['Welches Tier eignet sich als Geschenk für ein Kind?', 'Keines als Überraschung. Kaninchen, Meerschweinchen und Wellensittiche sind nach dem Tierschutzbund keine Kuscheltiere und dürfen nicht allein leben, Goldhamster sind nachtaktiv und passen nicht ins Kinderzimmer. Die Verantwortung liegt immer bei den Eltern. Wenn ein Kind sich ein Tier wünscht, klärt die Familie das gemeinsam und in Ruhe.'],
+    ['Was kann ich statt eines Tieres schenken?', 'Zum Beispiel einen Gutschein für einen gemeinsamen Besuch im Tierheim nach den Feiertagen, eine Patenschaft, einen Ratgeber zur artgerechten Haltung oder Zeit als ehrenamtlicher Hundeausführer. Patenschaft, Ratgeber und Geschenk-Mitgliedschaft nennt der Deutsche Tierschutzbund ausdrücklich.'],
+    ['Was tun, wenn das geschenkte Tier nicht passt?', 'Früh ehrlich sein und vorher im Tierheim anrufen, denn viele sind voll und nehmen Tiere nur nach Absprache auf. Das Tierheim Berlin etwa bittet darum, zunächst selbst ein gutes Zuhause mit Schutzvertrag zu suchen, und nimmt das Tier in einer Notlage auf. Ein Tier lässt sich nicht einfach umtauschen.'],
+  ],
   'zucht-und-vermehrung': [
     ['Was ist der Unterschied zwischen Züchter und Vermehrer?', 'Nach den Kriterien von TASSO und VIER PFOTEN zeigt ein seriöser Züchter Elterntiere und Zuchtstätte, lässt Besuche zu, züchtet in der Regel nur eine Rasse, lässt die Elterntiere auf rassebedingte Erbkrankheiten untersuchen und berät auch nach dem Einzug. Vermehrer richten sich auf schnellen Absatz aus. Am Preis erkennst du Vermehrer nicht: Auch illegale Händler verlangen inzwischen hohe Preise.'],
     ['Schützt eine Ahnentafel vor kranken Tieren?', 'Nein. Nach der Zuchtordnung des VDH dokumentiert das Zuchtbuch die Abstammung der Hunde; die Ahnentafel ist ein Auszug daraus. Sie ist ein Abstammungsnachweis, kein Gesundheitszeugnis. Welche Gesundheitsuntersuchungen verlangt werden, legen die Rassezuchtvereine fest.'],
@@ -594,6 +610,30 @@ const faqByPage = {
 };
 
 const evidenceByPage = {
+  'tiere-als-geschenk': {
+    facts: [
+      'Der Deutsche Tierschutzbund rät davon ab, Tiere zu verschenken, und hält die Feiertage für keinen geeigneten Zeitpunkt für die Eingewöhnung.',
+      'Ohne Einwilligung der Erziehungsberechtigten dürfen Wirbeltiere nicht an Kinder oder Jugendliche unter 16 Jahren abgegeben werden (§ 11c Tierschutzgesetz).',
+    ],
+    sources: [
+      ['Deutscher Tierschutzbund: Tiere sind keine Weihnachtsgeschenke', 'https://www.tierschutzbund.de/tiere-themen/tierschutz-im-alltag/tiere-sind-keine-weihnachtsgeschenke/'],
+      ['Deutscher Tierschutzbund: Pressemeldung vom 27.11.2025', 'https://www.tierschutzbund.de/ueber-uns/aktuelles/presse/meldung/tiere-sind-keine-weihnachtsgeschenke-verantwortung-endet-nicht-unterm-baum/'],
+      ['Deutscher Tierschutzbund: Pressemeldung vom 05.12.2023', 'https://www.tierschutzbund.de/ueber-uns/aktuelles/presse/meldung/tiere-sind-keine-weihnachtsgeschenke/'],
+      ['Tierschutzgesetz § 11c', 'https://www.gesetze-im-internet.de/tierschg/__11c.html'],
+      ['BGB § 477', 'https://www.gesetze-im-internet.de/bgb/__477.html'],
+      ['Gebührenordnung für Tierärzte (GOT)', 'https://www.gesetze-im-internet.de/got_2022/'],
+      ['Deutscher Tierschutzbund: Illegaler Heimtierhandel, Auswertung 2025', 'https://www.tierschutzbund.de/fileadmin/Seiten/tierschutzbund.de/Downloads/Berichte/Auswertung_Illegaler_Heimtierhandel_2025.pdf'],
+      ['VIER PFOTEN: Tiere gehören nicht unter den Weihnachtsbaum (2023)', 'https://www.vier-pfoten.de/unseregeschichten/presse/dezember-2023/tiere-gehoeren-nicht-unter-den-weihnachtsbaum'],
+      ['Deutscher Tierschutzbund: Silvester mit Haustieren', 'https://www.tierschutzbund.de/tiere-themen/tierschutz-im-alltag/tiere-an-silvester/'],
+      ['Holland (2019): Acquiring a Pet Dog', 'https://www.mdpi.com/2076-2615/9/4/124'],
+    ],
+    guardrails: [
+      'Wie viele verschenkte Tiere in Deutschland wieder abgegeben werden, wird nicht erhoben; die Aussagen dazu stammen aus der Erfahrung der Tierheime.',
+      'Die Kostenangaben sind Mindestschätzungen des Tierschutzbundes ohne Tierarzt- und Versicherungskosten.',
+      'Die Rechtshinweise geben den Wortlaut der Vorschriften wieder und ersetzen keine Rechtsberatung.',
+      'Die Studien zu Denkfallen wurden an Geschenken, Aufgaben, Babyfotos und Kaufentscheidungen allgemein gemacht, nicht an Tiergeschenken; sie erklären Muster, sie belegen sie nicht für den Tierkauf.',
+    ],
+  },
   'woher-kommt-mein-tier': {
     facts: [
       'Nach Angabe des ZZF verkauft der Zoofachhandel Kleinsäuger, Vögel, Fische, Reptilien, Amphibien und Insekten, aber keine Hunde und Katzen.',
@@ -2037,6 +2077,13 @@ const firstContentImageByPage = {
     type: 'image/jpeg',
     alt: 'Katze sitzt in einer weichen Transportbox.',
   },
+  'tiere-als-geschenk': {
+    src: 'assets/images/rabbit-adoption-enclosure.jpg',
+    width: 1920,
+    height: 2560,
+    type: 'image/jpeg',
+    alt: 'Kaninchen wird vor einer Adoption in einem Außengehege gehalten.',
+  },
 };
 
 Object.assign(firstContentImageByPage, {
@@ -2403,6 +2450,11 @@ const socialCopyByPage = {
     title: 'Rassekrankheiten erkennen, bevor Nachfrage Leid finanziert',
     description: 'Suchbares Lexikon zu Qualzucht und rassetypischen Erkrankungen bei Hunden, Katzen und Kaninchen, mit Quellen und klarer Einordnung.',
   },
+  'tiere-als-geschenk': {
+    eyebrow: 'Vor dem Schenken',
+    title: 'Ein Tier als Geschenk?',
+    description: 'Wer gefragt werden sollte, was ein Tier kostet, was Studien zeigen und was du stattdessen schenken kannst.',
+  },
   'woher-kommt-mein-tier': {
     eyebrow: 'Herkunft prüfen',
     title: 'Woher kommt mein Tier?',
@@ -2553,6 +2605,7 @@ const keywordByPage = {
   kastration: ['Kastration', 'Kastrationspflicht', 'Tierschutz', 'Katzen', 'Kaninchen'],
   qualzucht: ['Qualzucht', 'Rassekrankheiten', 'Rassemerkmale', 'Atemnot', 'Gendefekte', 'Tierleid'],
   adoption: ['Adoption', 'Tierheim', 'Tierschutz', 'Schutzgebühr', 'Pflegestelle'],
+  'tiere-als-geschenk': ['Tier als Geschenk', 'Tiere zu Weihnachten', 'Haustier verschenken', 'Weihnachtsgeschenk Tier', 'Tier für Kinder', 'Patenschaft verschenken'],
   'woher-kommt-mein-tier': ['Herkunft Haustier', 'Zoofachhandel', 'Kleinanzeigen', 'Züchter', 'Tierheim', 'Mitleidskauf'],
   selbsttest: ['Haustier Selbsttest', 'bereit für ein Tier', 'Zeit', 'Geld', 'Betreuung'],
   notfall: ['Tiernotfall', 'Vergiftung', 'Atemnot', 'Tierarzt', 'Warnsignale'],

@@ -89,6 +89,7 @@ const pages = [
   { id: 'wildtierhaltung', file: 'wildtierhaltung/index.html', canonical: `${baseUrl}/wildtierhaltung/index.html` },
   { id: 'wildkatzenbaby-gefunden', file: 'katzen/wildkatzenbaby-gefunden/index.html', canonical: `${baseUrl}/katzen/wildkatzenbaby-gefunden/index.html` },
   { id: 'noch-nicht-bereit', file: 'noch-nicht-bereit/index.html', canonical: `${baseUrl}/noch-nicht-bereit/index.html` },
+  { id: 'tiere-als-geschenk', file: 'tiere-als-geschenk/index.html', canonical: `${baseUrl}/tiere-als-geschenk/index.html` },
 ];
 
 const pageIds = new Set(pages.map((page) => page.id));
