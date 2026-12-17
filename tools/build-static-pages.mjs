@@ -17,6 +17,8 @@ const sourcePath = path.join(projectRoot, 'src', 'site-source.html');
 const legacyIndexPath = path.join(projectRoot, 'index.html');
 const baseUrl = 'https://wahre-haustierliebe.de';
 const siteName = 'Wa(h)re Haustier(liebe)';
+// Cookiefreier Besucherzähler (Webworks-Zähler, eigener Server von Andersen Webworks); steht in jeder öffentlichen Seite einmal im Kopf.
+const counterScriptTag = '<script defer src="https://stats.jan-erik-andersen.de/zaehler.js" data-endpunkt="https://stats.jan-erik-andersen.de/zaehler.php"></script>';
 // Keep generated discovery metadata current while allowing reproducible releases in CI.
 const lastmod = process.env.SEO_LASTMOD || '2026-08-25';
 const faviconSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Wa(h)re Haustier(liebe)">
@@ -55,10 +57,10 @@ const pages = [
     id: 'datenschutz',
     slug: 'datenschutz',
     title: 'Datenschutzerklärung',
-    description: 'Datenschutzerklärung für Wa(h)re Haustier(liebe): Hosting über GitHub Pages, Speicherung im Browser bei Quiz und Urlaubsplan, Kontakt, Betroffenenrechte.',
+    description: 'Datenschutzerklärung für Wa(h)re Haustier(liebe): Hosting über GitHub Pages, anonyme Besucherzählung ohne Cookies, Speicherung im Browser bei Quiz und Urlaubsplan, Kontakt, Betroffenenrechte.',
     intent: 'Datenschutzinformationen nach DSGVO und TDDDG für die Website',
     priority: '0.35',
-    lastmod: '2026-11-07',
+    lastmod: '2026-12-16',
     staticOnly: true,
   },
   {
@@ -3704,6 +3706,11 @@ ${staticCssForInline}
   return `${buildCriticalCss(prefix)}\n  <link rel="preload" href="${prefix}assets/site.css" as="style" onload="this.onload=null;this.rel='stylesheet'">\n  <noscript><link rel="stylesheet" href="${prefix}assets/site.css"></noscript>`;
 }
 
+// Der Prerender serialisiert defer als defer=""; die Zählerzeile soll im Quelltext genau so stehen, wie der Zähler sie vorgibt.
+function restoreCounterScript(html) {
+  return html.replace(counterScriptTag.replace('<script defer ', '<script defer="" '), () => counterScriptTag);
+}
+
 function restoreAsyncCssLinks(html) {
   return html.replace(
     /<link rel="stylesheet" href="([^"]*assets\/site\.css)" as="style" onload="this\.onload=null;this\.rel='stylesheet'">/g,
@@ -3757,6 +3764,7 @@ function buildHead(page, prefix) {
 ${buildIconLinks(prefix)}
   ${buildStylesheetLinks(prefix)}
   ${schema}
+  ${counterScriptTag}
 </head>`;
 }
 
@@ -4048,7 +4056,7 @@ async function prerenderSectionPages() {
       return `<!DOCTYPE html>\n${document.documentElement.outerHTML}\n`;
     });
     await context.close();
-    await writeFileEnsured(pageFile, ensureInertHiddenRegions(restoreAsyncCssLinks(addImageAttributes(transformLinks(html, pageConfig)))));
+    await writeFileEnsured(pageFile, ensureInertHiddenRegions(restoreCounterScript(restoreAsyncCssLinks(addImageAttributes(transformLinks(html, pageConfig))))));
   }
 
   await browser.close();
@@ -4615,6 +4623,8 @@ ${content}
         () => `${liveHeader.trim()}
 `,
       );
+      if (!standaloneSource.includes(counterScriptTag)) standaloneSource = standaloneSource.replace('</head>', () => `  ${counterScriptTag}
+</head>`);
       await writeFileEnsured(outputPathFor(page), standaloneSource);
       continue;
     }

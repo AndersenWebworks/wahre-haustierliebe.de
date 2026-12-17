@@ -1,6 +1,6 @@
 # WHL PWA – Pflegeanleitung
 
-Diese PWA lebt von den Fragen. Sie sitzt unter `pwa/` im Projektordner und ist eine statische Web-App ohne Build-Step, ohne Framework, ohne Tracking.
+Diese PWA lebt von den Fragen. Sie sitzt unter `pwa/` im Projektordner und ist eine statische Web-App ohne Build-Step, ohne Framework, ohne Tracking durch Dritte.
 
 ## Aufbau
 
@@ -198,7 +198,7 @@ Neue Texte sind warm, kurz und ohne Belehrung. Beispiel: „Stimmt." statt „Ko
 - Streak-Toast ab drei Treffern in Folge, kein Punktezähler über den Score hinaus.
 - Erklärung pro Antwort, Wiki-Brücke immer mit dabei.
 - Highscore bleibt in `localStorage`, niemals im Netz, getrennt pro Modus und Kategorie.
-- Keine Cookies, kein Tracking, keine externe Analytics.
+- Keine Cookies, kein Tracking durch Dritte, keine externe Analytics. Einzige Messung: der cookiefreie Webworks-Zähler (`stats.jan-erik-andersen.de`), eingebunden per Skriptzeile im Kopf jeder Seite.
 - Sharing läuft über die Web Share API; Fallback ist die Zwischenablage.
 
 ## Test vor dem Live-Deploy
