@@ -233,7 +233,7 @@ const pages = [
     intent: 'Tierärztlichen Notdienst nach Bundesland finden',
     priority: '0.85',
     staticOnly: true,
-    lastmod: '2026-11-07',
+    lastmod: '2026-12-17',
   },
   {
     id: 'wissen',
@@ -1508,6 +1508,8 @@ const evidenceByPage = {
       ['Bundestierärztekammer: Mitgliederübersicht', 'https://www.bundestieraerztekammer.de/btk/mitglieder/'],
       ['Bundestierärztekammer: Notdienst-Einordnung', 'https://www.bundestieraerztekammer.de/presse/2019/08/notdienst-flyer.php'],
       ['Thieme Vet-News: Übersicht zentraler Notrufnummern', 'https://tiermedizin.thieme.de/aktuelles/vet-news/detail/zentrale-rufnummer-fuer-tieraerztlichen-notdienst-1717'],
+      ['Landestierärztekammer Mecklenburg-Vorpommern: Notdienst-Flyer', 'https://daten2.verwaltungsportal.de/dateien/seitengenerator/e7e7c8582013979b7a062ae154f4c941229748/Notdienstflyer.pdf'],
+      ['Landestierärztekammer Brandenburg: Notdienst', 'https://www.ltk-brandenburg.de/seite/843301/notdienst.html'],
     ],
     guardrails: [
       'Öffnungszeiten und Erreichbarkeit können sich ändern; ruf vor der Anfahrt beim Notdienst an.',
