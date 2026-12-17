@@ -2,7 +2,7 @@
 
 Format: Karussell, 8 Folien, hochkant 4:5 (1080 x 1350 px). Vorgesehen für Mittwoch, 23.12.2026, 09:00 Uhr (Mittwochsrhythmus, letzter Mittwoch vor Heiligabend). Erst nach Freigabe durch Annemarie veröffentlichen; Annemarie veröffentlicht selbst.
 
-Status: Entwurf vom 17.12.2026 nach der Durchsprache mit Rainer, Smeralda und Eugen. Texte und Bilder noch nicht von Annemarie freigegeben.
+Status: Am 17.12.2026 von Annemarie veröffentlicht (statt wie geplant am 23.12.), mit der finalen Fassung dieser Datei.
 Website-Seite: https://wahre-haustierliebe.de/tiere-als-geschenk/index.html („Ein Tier als Geschenk?“). Muss vor dem Beitrag veröffentlicht sein.
 
 ## Folien
@@ -38,8 +38,8 @@ Quelle: Deutscher Tierschutzbund
 **Folie 5** (Bild: folie-5)
 Ein Welpe bis Heiligabend?
 Genau davon leben illegale Händler.
-Im November 2023 wurden mehr als 225 Welpen beschlagnahmt, fast ein Drittel des ganzen Jahres. Die meisten zu jung, viele krank.
-Quelle: VIER PFOTEN, Deutscher Tierschutzbund
+Der Tierschutzbund zählte 2025 2.151 beschlagnahmte Tiere aus illegalem Handel. Die meisten Hunde und Katzen waren zu jung, viele krank.
+Quelle: Deutscher Tierschutzbund, VIER PFOTEN
 
 **Folie 6** (Bild: folie-6)
 Die Rechnung kommt im Sommer.
@@ -59,6 +59,8 @@ Alles zum Thema: „Ein Tier als Geschenk?“, Link im Profil.
 Teil das mit allen, die noch Geschenke suchen.
 
 ## Caption
+
+Würdest du dich freuen, wenn dir jemand ungefragt zehn Jahre Verantwortung schenkt?
 
 Unterm Baum strahlen alle. Gefragt wurde keiner: nicht der Mensch, der das Tier ab morgen versorgt, und nicht das Tier.
 
@@ -97,7 +99,7 @@ Einzelnachweise je Folie (Titel, Urheber, Lizenz, Commons-Link, Zuschnitt): bild
 - Folie 3: Lea Schmitz, Deutscher Tierschutzbund, Pressemeldung 27.11.2025 (https://www.tierschutzbund.de/ueber-uns/aktuelles/presse/meldung/tiere-sind-keine-weihnachtsgeschenke-verantwortung-endet-nicht-unterm-baum/). „Kaninchen sind keine Kuscheltiere!“ (Tierschutzbund, Zwergkaninchen); „Meerschweinchen sind keine Schmusetiere.“ (Tierschutzbund, Meerschweinchen).
 - Folie 4: „Zwei 10-jährige Kaninchen kosten mindestens 10.770€“; „Ein 14-jähriger mittelgroßer, nicht gelisteter Hund kostet mindestens 17.500 bis 20.000€“; Tierarzt „kann nicht pauschal eingerechnet werden“ (Tierschutzbund, Zwergkaninchen und Hundehaltung). Seiten ohne Stand-Datum, abgerufen 17.12.2026.
 - Folie 6: „Viele tierische Weihnachtsgeschenke finden sich im Laufe des neuen Jahres in den Tierheimen wieder.“ (Pressemeldung 27.11.2025); „Insbesondere, wenn im Sommer die Urlaubszeit ansteht und keine Betreuungsmöglichkeit vorhanden ist, ist dies oft der Anlass, das Tier abzugeben.“ (Pressemeldung 05.12.2023). „Wieder alles verlieren“ fasst zusammen: „Der Verlust des neuen Zuhauses … kann traumatisch für die Tiere sein“ (Tierschutzbund-Ratgeberseite).
-- Folie 5: „mehr als 225 Welpen beschlagnahmt“ im November 2023, fast ein Drittel der 763 Beschlagnahmungen des Jahres (VIER PFOTEN, 04.12.2023, https://www.vier-pfoten.de/unseregeschichten/presse/dezember-2023/tiere-gehoeren-nicht-unter-den-weihnachtsbaum). „In 86,08 % der Fälle waren die Hunde und Katzen zu jung für einen legalen Grenzübertritt. In ¾ der Fälle, zu denen Angaben zum Gesundheitszustand vorlagen, zeigten die Tiere Krankheitsanzeichen.“ (Deutscher Tierschutzbund, Auswertung Illegaler Heimtierhandel 2025, Stand Mai 2026).
+- Folie 5: „Die traditionell hohe Nachfrage nach Hundewelpen zur Weihnachtszeit“ (VIER PFOTEN, 04.12.2023, https://www.vier-pfoten.de/unseregeschichten/presse/dezember-2023/tiere-gehoeren-nicht-unter-den-weihnachtsbaum). „2.151 Tiere beschlagnahmt“ (Deutscher Tierschutzbund, Auswertung Illegaler Heimtierhandel 2025, Stand Mai 2026, https://www.tierschutzbund.de/fileadmin/Seiten/tierschutzbund.de/Downloads/Berichte/Auswertung_Illegaler_Heimtierhandel_2025.pdf). „In 86,08 % der Fälle waren die Hunde und Katzen zu jung für einen legalen Grenzübertritt. In ¾ der Fälle, zu denen Angaben zum Gesundheitszustand vorlagen, zeigten die Tiere Krankheitsanzeichen.“ (Deutscher Tierschutzbund, Auswertung Illegaler Heimtierhandel 2025, Stand Mai 2026).
 - Folie 7: Abschnitt „Das Tier ist schon da“ der Seite.
 - Folie 8: „Die zukünftige Familie und das neue Haustier sollten immer die Möglichkeit haben, sich vorher kennenzulernen!“ (Tierschutzbund-Ratgeberseite). Der Gutschein ist ein Vorschlag der Seite.
 - Caption: „Ein Tier ist kein Spielzeug, das nach den Feiertagen im Schrank verschwinden kann“ (Lea Schmitz, 27.11.2025). Lebenserwartung: Tierschutzbund (Kaninchen „im Durchschnitt acht bis zehn“, Hund „ca. zwischen 8 bis 14“, Katze „bis zu 20“). Vermittlungspausen: Tierheim Nürnberg 15.12.2025–02.01.2026 (nordbayern.de), Hamburg, Chemnitz. Alles weitere wie auf der Seite.
