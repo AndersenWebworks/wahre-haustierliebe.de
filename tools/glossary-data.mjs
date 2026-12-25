@@ -56,6 +56,13 @@ export const glossaryTerms = [
     description: 'Schutz gefährdeter Tier- und Pflanzenarten. Bei Haustieren geht es vor allem um Herkunftsnachweise, Handel, CITES-Papiere und Meldepflichten.',
   },
   {
+    key: 'assistenzhund',
+    title: 'Assistenzhund',
+    summary: 'Eigens ausgebildeter Hund, der einem Menschen mit Behinderung ein selbstbestimmtes Leben ermöglicht oder erleichtert.',
+    description: 'Eigens ausgebildeter Hund, der einem Menschen mit Behinderung ein selbstbestimmtes Leben ermöglicht oder erleichtert. Das Recht unterscheidet Blindenführhunde, Mobilitätsassistenzhunde, Signalassistenzhunde, Warn- und Anzeige-Assistenzhunde und PSB-Assistenzhunde.',
+    seeAlso: { page: 'silvester-feuerwerk', label: 'Mehr dazu: Silvester und Feuerwerk' },
+  },
+  {
     key: 'atemnot',
     title: 'Atemnot',
     summary: 'Erschwerte oder auffällige Atmung. Bei Tieren immer ernst nehmen und im Zweifel sofort tierärztlich abklären.',
@@ -175,6 +182,13 @@ export const glossaryTerms = [
     title: 'Gendefekt',
     summary: 'Erblicher Fehler im Erbgut, der Gesundheit, Körperbau oder normale Funktionen eines Tieres beeinträchtigen kann.',
     description: 'Erblicher Fehler im Erbgut, der Gesundheit, Körperbau oder normale Funktionen eines Tieres beeinträchtigen kann. In der Zucht werden solche Defekte oft unbemerkt weitergegeben.',
+  },
+  {
+    key: 'geraeuschangst',
+    title: 'Geräuschangst',
+    summary: 'Starke Angst vor bestimmten Geräuschen wie Knallen, Schüssen oder Donner. Sie kann sich verstärken und auf andere Geräusche übergehen.',
+    description: 'Starke Angst vor bestimmten Geräuschen wie Knallen, Schüssen oder Donner. Zeichen sind Zittern, Hecheln, Verstecken, Erstarren oder Flucht. Wiederholte Knalle können die Angst verstärken, und sie kann auf andere Geräusche übergehen. Sie lässt sich behandeln.',
+    seeAlso: { page: 'silvester-feuerwerk', label: 'Mehr dazu: Silvester und Feuerwerk' },
   },
   {
     key: 'globuli',
