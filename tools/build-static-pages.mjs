@@ -219,6 +219,15 @@ const pages = [
     lastmod: '2026-12-17',
   },
   {
+    id: 'silvester-feuerwerk',
+    slug: 'silvester-feuerwerk',
+    title: 'Silvester und Feuerwerk: So schützt du Haustiere und Wildtiere',
+    description: 'Was Böller und Raketen für Hunde, Katzen, Kleintiere, Pferde und Wildtiere bedeuten, mit Fahrplan bis Neujahr und Hilfe bei Angst.',
+    intent: 'Tiere vor, an und nach Silvester sicher durch das Feuerwerk bringen',
+    priority: '0.85',
+    lastmod: '2026-12-25',
+  },
+  {
     id: 'selbsttest',
     slug: 'selbsttest',
     title: 'Haustier-Selbsttest: Bin ich bereit für ein Tier?',
@@ -463,6 +472,13 @@ const glossaryTermByKey = new Map(glossaryTerms.map((term) => [term.key, term]))
 let staticCssForInline = '';
 
 const faqByPage = {
+  'silvester-feuerwerk': [
+    ['Darf ich meinen Hund an Silvester trösten?', 'Ja. Du musst ihn nicht ignorieren. Sucht er deine Nähe, darf er sie haben. Zieht er sich zurück, lass ihn in Ruhe. Bleib selbst ruhig und dränge ihm nichts auf.'],
+    ['Wie lange sollen Freigängerkatzen an Silvester drinnen bleiben?', 'Der Deutsche Tierschutzbund rät, sie zwei bis drei Tage vor und nach Silvester nicht hinauszulassen.'],
+    ['Kann ich meinem Tier etwas zur Beruhigung geben?', 'Nichts auf eigene Faust und niemals Alkohol, auch keinen Eierlikör. Ob ein Medikament infrage kommt, entscheidet die Tierarztpraxis für das einzelne Tier. Ruf früh an, denn manche Behandlungen beginnen schon Tage vorher.'],
+    ['Woran erkenne ich, dass mein Hund Angst vor Feuerwerk hat?', 'Typische Zeichen sind Zittern, starkes Hecheln, verweigertes Futter, Verkriechen und Fluchtversuche. Manche Hunde weichen ihrem Menschen auch nur nicht mehr von der Seite.'],
+    ['Was tun, wenn mein Tier an Silvester entlaufen ist?', 'Melde es sofort dem Haustierregister, bei dem es eingetragen ist, etwa TASSO oder FINDEFIX, und frag im Tierheim nach. Ist es noch nicht registriert, hol das am besten vor Silvester nach.'],
+  ],
   'woher-kommt-mein-tier': [
     ['Verkauft der Zoofachhandel Hunde und Katzen?', 'Nach Angabe des Branchenverbands ZZF nicht: Dort gibt es laut ZZF keine Hunde und Katzen. Der Deutsche Tierschutzbund schreibt, der ZZF habe sich entschlossen, in angeschlossenen Zoofachgeschäften keine Hunde und Katzen anzubieten. Ob jedes Geschäft in Deutschland so verfährt, sagen die Quellen nicht. In § 11 Tierschutzgesetz steht kein solches Verbot.'],
     ['Muss mich der Zoofachhandel beraten?', 'Wer gewerblich mit Wirbeltieren handelt, braucht eine Erlaubnis (§ 11 Tierschutzgesetz). Gibt er einem Käufer erstmals eine Tierart ab, muss er schriftlich mitgeben, was das Tier wesentlich braucht (§ 21 Absatz 5 Nummer 2, Übergangsvorschrift). Nach Darstellung von ZZF und TVT darf im Verkauf nur sachkundiges Personal arbeiten. Eine allgemeine gesetzliche Pflicht zur Beratung steht nicht im Wortlaut dieser Vorschriften; ZZF und TVT leiten die Beratung aus der Sachkunde ab.'],
@@ -610,6 +626,33 @@ const faqByPage = {
 };
 
 const evidenceByPage = {
+  'silvester-feuerwerk': {
+    facts: [
+      'Die Bundestierärztekammer empfiehlt aus Gründen des Tierschutzes, auf privates Silvesterfeuerwerk zu verzichten.',
+      'In der Nähe von Feuerwerk waren in den Niederlanden in der Silvesternacht im Mittel 1.000-mal so viele Vögel in der Luft wie in anderen Nächten.',
+      'An Silvester und Neujahr 2025/26 wurden bei TASSO 376 Hunde als entlaufen gemeldet.',
+    ],
+    sources: [
+      ['Bundestierärztekammer: Silvester, für Tiere kein Grund zum Feiern (14.12.2026)', 'https://www.bundestieraerztekammer.de/presse/2026/12/Silvester-Fuer-Tiere-kein-Grund-zum-Feiern.php'],
+      ['Deutscher Tierschutzbund: Silvester mit Haustieren', 'https://www.tierschutzbund.de/tiere-themen/tierschutz-im-alltag/tiere-an-silvester/'],
+      ['TASSO: Silvester mit Heimtier', 'https://www.tasso.net/Service/Wissensportal/Tierhaltung/Silvester-mit-Heimtier?lang=de-DE'],
+      ['Riemer (2019): Feuerwerksangst bei Hunden, PLOS ONE', 'https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0218150'],
+      ['Riemer: Was gegen Feuerwerksangst hilft', 'https://www.biorxiv.org/content/10.1101/663294v2.full'],
+      ['University of Bristol (2013): Geräuschangst bei Hunden', 'https://www.bristol.ac.uk/news/2013/9152.html'],
+      ['Engel u. a. (2019): Behandlung von Geräuschangst bei Hunden', 'https://academic.oup.com/jvim/article/33/6/2675/8492594'],
+      ['Gronqvist, Rogers und Gee (2016): Pferde und Feuerwerk', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4810048/'],
+      ['Hoekstra u. a. (2023): Vögel in der Silvesternacht', 'https://www.sciencedaily.com/releases/2023/12/231211114618.htm'],
+      ['Max-Planck-Gesellschaft (2022): Wildgänse und Feuerwerk', 'https://www.mpg.de/19528005/1121-ornr-fireworks-have-long-lasting-effects-on-wild-birds-987453-x'],
+      ['Deutsche Wildtier Stiftung: Silvester und Wildtiere', 'https://www.deutschewildtierstiftung.de/aktuelles/artikel/frohes-neues-jahr-auch-fuer-wildtiere'],
+      ['Erste Verordnung zum Sprengstoffgesetz § 23', 'https://www.gesetze-im-internet.de/sprengv_1/__23.html'],
+    ],
+    guardrails: [
+      'Die Zahlen zu Hunden und Pferden stammen überwiegend aus Befragungen von Halterinnen und Haltern.',
+      'Die Denkmuster wurden an Notfällen, Hotelgästen und Studierenden untersucht, nicht an Menschen, die Feuerwerk zünden.',
+      'Ob und welches Medikament ein Tier bekommt, entscheidet die Tierarztpraxis.',
+      'Örtliche Verbote und Regeln können strenger sein als das Bundesrecht.',
+    ],
+  },
   'tiere-als-geschenk': {
     facts: [
       'Der Deutsche Tierschutzbund rät davon ab, Tiere zu verschenken, und hält die Feiertage für keinen geeigneten Zeitpunkt für die Eingewöhnung.',
@@ -2077,6 +2120,13 @@ const firstContentImageByPage = {
     type: 'image/jpeg',
     alt: 'Katze sitzt in einer weichen Transportbox.',
   },
+  'silvester-feuerwerk': {
+    src: 'assets/images/cat-hiding-under-bed.jpg',
+    width: 1920,
+    height: 1440,
+    type: 'image/jpeg',
+    alt: 'Getigerte Katze schaut geduckt unter einem Bett hervor.',
+  },
   'tiere-als-geschenk': {
     src: 'assets/images/rabbit-adoption-enclosure.jpg',
     width: 1920,
@@ -2450,6 +2500,11 @@ const socialCopyByPage = {
     title: 'Rassekrankheiten erkennen, bevor Nachfrage Leid finanziert',
     description: 'Suchbares Lexikon zu Qualzucht und rassetypischen Erkrankungen bei Hunden, Katzen und Kaninchen, mit Quellen und klarer Einordnung.',
   },
+  'silvester-feuerwerk': {
+    eyebrow: 'Jahreswechsel',
+    title: 'Silvester und Feuerwerk',
+    description: 'Was die Nacht für Tiere bedeutet, ein Fahrplan bis Neujahr und was bei Angst wirklich hilft.',
+  },
   'tiere-als-geschenk': {
     eyebrow: 'Vor dem Schenken',
     title: 'Ein Tier als Geschenk?',
@@ -2605,6 +2660,7 @@ const keywordByPage = {
   kastration: ['Kastration', 'Kastrationspflicht', 'Tierschutz', 'Katzen', 'Kaninchen'],
   qualzucht: ['Qualzucht', 'Rassekrankheiten', 'Rassemerkmale', 'Atemnot', 'Gendefekte', 'Tierleid'],
   adoption: ['Adoption', 'Tierheim', 'Tierschutz', 'Schutzgebühr', 'Pflegestelle'],
+  'silvester-feuerwerk': ['Silvester', 'Feuerwerk', 'Böller', 'Hund Angst Silvester', 'Katze Silvester', 'Wildtiere Feuerwerk'],
   'tiere-als-geschenk': ['Tier als Geschenk', 'Tiere zu Weihnachten', 'Haustier verschenken', 'Weihnachtsgeschenk Tier', 'Tier für Kinder', 'Patenschaft verschenken'],
   'woher-kommt-mein-tier': ['Herkunft Haustier', 'Zoofachhandel', 'Kleinanzeigen', 'Züchter', 'Tierheim', 'Mitleidskauf'],
   selbsttest: ['Haustier Selbsttest', 'bereit für ein Tier', 'Zeit', 'Geld', 'Betreuung'],
