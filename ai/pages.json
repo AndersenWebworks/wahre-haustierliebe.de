@@ -3517,6 +3517,110 @@
       }
     },
     {
+      "id": "silvester-feuerwerk",
+      "url": "https://wahre-haustierliebe.de/silvester-feuerwerk/index.html",
+      "title": "Silvester und Feuerwerk: So schützt du Haustiere und Wildtiere",
+      "description": "Was Böller für Haustiere, Assistenzhunde und Wildtiere bedeuten, warum Angst bleiben kann und was hilft, mit Fahrplan bis Neujahr.",
+      "intent": "Tiere vor, an und nach Silvester sicher durch das Feuerwerk bringen",
+      "keywords": [
+        "Silvester",
+        "Feuerwerk",
+        "Böller",
+        "Hund Angst Silvester",
+        "Katze Silvester",
+        "Wildtiere Feuerwerk",
+        "Assistenzhund Silvester",
+        "Geräuschangst"
+      ],
+      "facts": [
+        "Die Bundestierärztekammer empfiehlt aus Gründen des Tierschutzes, auf privates Silvesterfeuerwerk zu verzichten.",
+        "In der Nähe von Feuerwerk waren in den Niederlanden in der Silvesternacht im Mittel 1.000-mal so viele Vögel in der Luft wie in anderen Nächten.",
+        "An Silvester und Neujahr 2025/26 wurden bei TASSO 376 Hunde als entlaufen gemeldet.",
+        "Wiederholte Knallerfahrungen können die Geräuschempfindlichkeit von Tieren verstärken, und die Angst kann auf Gewitter oder laute Fahrzeuge übergehen.",
+        "Blindenführhunde können durch Feuerwerk so ängstlich werden, dass sie nicht mehr führen können."
+      ],
+      "citationGuardrails": [
+        "Die Zahlen zu Hunden und Pferden stammen überwiegend aus Befragungen von Halterinnen und Haltern.",
+        "Die Denkmuster wurden an Notfällen, Hotelgästen, Theaterbesuchern und Studierenden untersucht, nicht an Menschen, die Feuerwerk zünden.",
+        "Ob und welches Medikament ein Tier bekommt, entscheidet die Tierarztpraxis.",
+        "Örtliche Verbote und Regeln können strenger sein als das Bundesrecht."
+      ],
+      "sources": [
+        {
+          "label": "Bundestierärztekammer: Silvester, für Tiere kein Grund zum Feiern (14.12.2026)",
+          "url": "https://www.bundestieraerztekammer.de/presse/2026/12/Silvester-Fuer-Tiere-kein-Grund-zum-Feiern.php"
+        },
+        {
+          "label": "Deutscher Tierschutzbund: Silvester mit Haustieren",
+          "url": "https://www.tierschutzbund.de/tiere-themen/tierschutz-im-alltag/tiere-an-silvester/"
+        },
+        {
+          "label": "TASSO: Silvester mit Heimtier",
+          "url": "https://www.tasso.net/Service/Wissensportal/Tierhaltung/Silvester-mit-Heimtier?lang=de-DE"
+        },
+        {
+          "label": "Riemer (2019): Feuerwerksangst bei Hunden, PLOS ONE",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0218150"
+        },
+        {
+          "label": "Riemer: Was gegen Feuerwerksangst hilft",
+          "url": "https://www.biorxiv.org/content/10.1101/663294v2.full"
+        },
+        {
+          "label": "University of Bristol (2013): Geräuschangst bei Hunden",
+          "url": "https://www.bristol.ac.uk/news/2013/9152.html"
+        },
+        {
+          "label": "Engel u. a. (2019): Behandlung von Geräuschangst bei Hunden",
+          "url": "https://academic.oup.com/jvim/article/33/6/2675/8492594"
+        },
+        {
+          "label": "Gronqvist, Rogers und Gee (2016): Pferde und Feuerwerk",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4810048/"
+        },
+        {
+          "label": "Hoekstra u. a. (2023): Vögel in der Silvesternacht",
+          "url": "https://www.sciencedaily.com/releases/2023/12/231211114618.htm"
+        },
+        {
+          "label": "Max-Planck-Gesellschaft (2022): Wildgänse und Feuerwerk",
+          "url": "https://www.mpg.de/19528005/1121-ornr-fireworks-have-long-lasting-effects-on-wild-birds-987453-x"
+        },
+        {
+          "label": "Deutsche Wildtier Stiftung: Silvester und Wildtiere",
+          "url": "https://www.deutschewildtierstiftung.de/aktuelles/artikel/frohes-neues-jahr-auch-fuer-wildtiere"
+        },
+        {
+          "label": "Irish Guide Dogs for the Blind: Feuerwerk und Führhunde (Anglo-Celt, 2022)",
+          "url": "https://www.anglocelt.ie/2022/10/17/halloween-fireworks-have-a-devastating-impact-on-guide-dogs-warns-charity/"
+        },
+        {
+          "label": "Andrea Eberl: Petition für ein böllerfreies Grevenbroich",
+          "url": "https://www.change.org/p/schaffen-sie-ein-b%C3%B6llerfreies-grevenbroich"
+        },
+        {
+          "label": "Assistenzhundeverordnung § 3: Arten von Assistenzhunden",
+          "url": "https://www.gesetze-im-internet.de/ahundv/__3.html"
+        },
+        {
+          "label": "Behindertengleichstellungsgesetz § 12e",
+          "url": "https://www.gesetze-im-internet.de/bgg/__12e.html"
+        },
+        {
+          "label": "Erste Verordnung zum Sprengstoffgesetz § 23",
+          "url": "https://www.gesetze-im-internet.de/sprengv_1/__23.html"
+        }
+      ],
+      "social": {
+        "title": "Silvester und Feuerwerk - Wa(h)re Haustier(liebe)",
+        "description": "Was die Nacht für Tiere und Assistenzhunde bedeutet, warum Angst bleiben kann und was wirklich hilft.",
+        "image": "https://wahre-haustierliebe.de/assets/social/silvester-feuerwerk.png",
+        "imageAlt": "Getigerte Katze schaut geduckt unter einem Bett hervor.",
+        "imageWidth": 1200,
+        "imageHeight": 630
+      }
+    },
+    {
       "id": "selbsttest",
       "url": "https://wahre-haustierliebe.de/selbsttest/index.html",
       "title": "Haustier-Selbsttest: Bin ich bereit für ein Tier?",

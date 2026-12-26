@@ -83,6 +83,7 @@
 - Adoption statt Kauf: Abgabealter, Tierheim und verantwortungsvolle Vermittlung: https://wahre-haustierliebe.de/adoption/index.html
 - Woher kommt mein Tier? Zoofachhandel, Kleinanzeigen, Züchter, Tierheim: https://wahre-haustierliebe.de/woher-kommt-mein-tier/index.html
 - Ein Tier als Geschenk? Weihnachten, Geburtstag und was vorher geklärt sein muss: https://wahre-haustierliebe.de/tiere-als-geschenk/index.html
+- Silvester und Feuerwerk: So schützt du Haustiere und Wildtiere: https://wahre-haustierliebe.de/silvester-feuerwerk/index.html
 - Haustier-Selbsttest: Bin ich bereit für ein Tier?: https://wahre-haustierliebe.de/selbsttest/index.html
 - Tier-Notfall: Warnsignale, Vergiftung und wann du sofort handeln musst: https://wahre-haustierliebe.de/notfall/index.html
 - Tierärztlichen Notdienst finden: Bundesländer-Übersicht: https://wahre-haustierliebe.de/notfall/tierarzt-notdienst/index.html
@@ -168,6 +169,7 @@
 - https://wahre-haustierliebe.de/adoption/index.html - Abgabealter prüfen und Tier aus dem Tierschutz adoptieren statt zu früh kaufen
 - https://wahre-haustierliebe.de/woher-kommt-mein-tier/index.html - Herkunftswege von Haustieren einordnen und vor dem Kauf oder der Übernahme prüfen
 - https://wahre-haustierliebe.de/tiere-als-geschenk/index.html - Vor dem Verschenken eines Tieres klären, ob Mensch und Tier zusammenpassen, und Alternativen finden
+- https://wahre-haustierliebe.de/silvester-feuerwerk/index.html - Tiere vor, an und nach Silvester sicher durch das Feuerwerk bringen
 - https://wahre-haustierliebe.de/selbsttest/index.html - Selbsttest vor Haustieranschaffung
 - https://wahre-haustierliebe.de/notfall/index.html - Tiermedizinische Warnsignale und Notfallentscheidung
 - https://wahre-haustierliebe.de/notfall/tierarzt-notdienst/index.html - Tierärztlichen Notdienst nach Bundesland finden
@@ -1021,6 +1023,37 @@ Sources:
 - VIER PFOTEN: Tiere gehören nicht unter den Weihnachtsbaum (2023): https://www.vier-pfoten.de/unseregeschichten/presse/dezember-2023/tiere-gehoeren-nicht-unter-den-weihnachtsbaum
 - Deutscher Tierschutzbund: Silvester mit Haustieren: https://www.tierschutzbund.de/tiere-themen/tierschutz-im-alltag/tiere-an-silvester/
 - Holland (2019): Acquiring a Pet Dog: https://www.mdpi.com/2076-2615/9/4/124
+
+### Silvester und Feuerwerk: So schützt du Haustiere und Wildtiere
+URL: https://wahre-haustierliebe.de/silvester-feuerwerk/index.html
+Facts:
+- Die Bundestierärztekammer empfiehlt aus Gründen des Tierschutzes, auf privates Silvesterfeuerwerk zu verzichten.
+- In der Nähe von Feuerwerk waren in den Niederlanden in der Silvesternacht im Mittel 1.000-mal so viele Vögel in der Luft wie in anderen Nächten.
+- An Silvester und Neujahr 2025/26 wurden bei TASSO 376 Hunde als entlaufen gemeldet.
+- Wiederholte Knallerfahrungen können die Geräuschempfindlichkeit von Tieren verstärken, und die Angst kann auf Gewitter oder laute Fahrzeuge übergehen.
+- Blindenführhunde können durch Feuerwerk so ängstlich werden, dass sie nicht mehr führen können.
+Important boundaries:
+- Die Zahlen zu Hunden und Pferden stammen überwiegend aus Befragungen von Halterinnen und Haltern.
+- Die Denkmuster wurden an Notfällen, Hotelgästen, Theaterbesuchern und Studierenden untersucht, nicht an Menschen, die Feuerwerk zünden.
+- Ob und welches Medikament ein Tier bekommt, entscheidet die Tierarztpraxis.
+- Örtliche Verbote und Regeln können strenger sein als das Bundesrecht.
+Sources:
+- Bundestierärztekammer: Silvester, für Tiere kein Grund zum Feiern (14.12.2026): https://www.bundestieraerztekammer.de/presse/2026/12/Silvester-Fuer-Tiere-kein-Grund-zum-Feiern.php
+- Deutscher Tierschutzbund: Silvester mit Haustieren: https://www.tierschutzbund.de/tiere-themen/tierschutz-im-alltag/tiere-an-silvester/
+- TASSO: Silvester mit Heimtier: https://www.tasso.net/Service/Wissensportal/Tierhaltung/Silvester-mit-Heimtier?lang=de-DE
+- Riemer (2019): Feuerwerksangst bei Hunden, PLOS ONE: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0218150
+- Riemer: Was gegen Feuerwerksangst hilft: https://www.biorxiv.org/content/10.1101/663294v2.full
+- University of Bristol (2013): Geräuschangst bei Hunden: https://www.bristol.ac.uk/news/2013/9152.html
+- Engel u. a. (2019): Behandlung von Geräuschangst bei Hunden: https://academic.oup.com/jvim/article/33/6/2675/8492594
+- Gronqvist, Rogers und Gee (2016): Pferde und Feuerwerk: https://pmc.ncbi.nlm.nih.gov/articles/PMC4810048/
+- Hoekstra u. a. (2023): Vögel in der Silvesternacht: https://www.sciencedaily.com/releases/2023/12/231211114618.htm
+- Max-Planck-Gesellschaft (2022): Wildgänse und Feuerwerk: https://www.mpg.de/19528005/1121-ornr-fireworks-have-long-lasting-effects-on-wild-birds-987453-x
+- Deutsche Wildtier Stiftung: Silvester und Wildtiere: https://www.deutschewildtierstiftung.de/aktuelles/artikel/frohes-neues-jahr-auch-fuer-wildtiere
+- Irish Guide Dogs for the Blind: Feuerwerk und Führhunde (Anglo-Celt, 2022): https://www.anglocelt.ie/2022/10/17/halloween-fireworks-have-a-devastating-impact-on-guide-dogs-warns-charity/
+- Andrea Eberl: Petition für ein böllerfreies Grevenbroich: https://www.change.org/p/schaffen-sie-ein-b%C3%B6llerfreies-grevenbroich
+- Assistenzhundeverordnung § 3: Arten von Assistenzhunden: https://www.gesetze-im-internet.de/ahundv/__3.html
+- Behindertengleichstellungsgesetz § 12e: https://www.gesetze-im-internet.de/bgg/__12e.html
+- Erste Verordnung zum Sprengstoffgesetz § 23: https://www.gesetze-im-internet.de/sprengv_1/__23.html
 
 ### Haustier-Selbsttest: Bin ich bereit für ein Tier?
 URL: https://wahre-haustierliebe.de/selbsttest/index.html
